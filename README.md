@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Shreya 👋
 
-<!--
-**shreyamishra-sudo/shreyamishra-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science student with a strong interest in data analysis and software development.
+I am currently learning data analysis using Python and working on improving my understanding of data handling, visualization, and real-world datasets.
 
-Here are some ideas to get you started:
+Alongside this, I build application-based projects and strengthen my core computer science fundamentals through hands-on practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Focus
+- Data analysis using Python (NumPy, Pandas, basic visualization)
+- Flutter application development with clean UI and navigation
+- Strengthening problem-solving and core CS concepts
+
+### Technical Skills
+- Programming Languages: Python, Java, C, Dart
+- Frameworks & Tools: Flutter, Git, GitHub
+- Concepts: OOP, basic DBMS, data analysis fundamentals
+
+### Projects
+- UTSAV – Event Management App (Flutter)
+- Data analysis practice projects and notebooks
+- Java programs focused on OOP and core concepts
+
+### Connect with me
+- LinkedIn: www.linkedin.com/in/shreya-mishra01
